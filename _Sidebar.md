@@ -4,5 +4,5 @@
 ***
 
 <code>
-   Test
+let capitalize = str => str.replace(/^./gi,str[0].toUpperCase());
 </code>
