@@ -1,1 +1,8 @@
-* String.prototype.capitalize
+>  String.prototype.capitalize
+
+
+***
+
+<code>
+   Test
+</code>
