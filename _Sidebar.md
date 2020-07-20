@@ -1,14 +1,12 @@
->  String.prototype.capitalize
-
-
 ***
+String.prototype.capitalize
 
 ```javascript
 let capitalize = str => str.replace(/^./gi,str[0].toUpperCase());
 ```
 
 ***
-> Напишите функцию camelize(str), которая преобразует строки вида «my-short-string» в «myShortString».
+ Напишите функцию camelize(str), которая преобразует строки вида «my-short-string» в «myShortString».
 
 ```javascript
 let camalize=(str)=>{
@@ -43,8 +41,10 @@ let filterRange=(arr,a,b)=>{			      let filtered = [];
 ```javascript
 let filterRangeInPlace(arr,a,b)=>{
   arr.forEach(item=>{
-   if(item>=a && item<=b)  {
-arr.splice(arr.indexOf(item,0),1);}
-});
+   if(item>=a && item<=b){
+      arr.splice(
+       arr.indexOf(item,0),1);
+   }
+  });
 }
 ```
