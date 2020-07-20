@@ -53,5 +53,6 @@ let filterRangeInPlace(arr,a,b)=>{
 
 ```javascript
 arr.sort((a,b)=>{
-   return a-b;			}).reverse();
+   return a-b;
+}).reverse();
 ```
