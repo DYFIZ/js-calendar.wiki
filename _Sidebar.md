@@ -41,6 +41,10 @@ let filterRange=(arr,a,b)=>{			      let filtered = [];
 Функция должна изменять принимаемый массив и ничего не возвращать.
 
 ```javascript
-let filterRangeInPlace(arr,a,b)=>{							  arr.forEach(item=>{			    if(item>=a && item<=b){		    arr.splice(arr.indexOf(item,0),1);				  }				});	
+let filterRangeInPlace(arr,a,b)=>{
+arr.forEach(item=>{
+   if(item>=a && item<=b){
+arr.splice(arr.indexOf(item,0),1);}
+});
 }
 ```
