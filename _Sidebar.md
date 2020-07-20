@@ -17,3 +17,15 @@ let camalize=(str)=>{
 }
 
 ```
+
+
+***
+Напишите функцию filterRange(arr, a, b), которая принимает массив arr, ищет в нём элементы между a и b и отдаёт массив этих элементов.
+
+Функция должна возвращать новый массив и не изменять исходный.
+```javascript
+let filterRange=(arr,a,b)=>{			      let filtered = [];				arr.forEach(item=>{
+if(item>=a && item<=b){			          filtered.push(item);			  }				});			
+return filtered;
+}
+```
