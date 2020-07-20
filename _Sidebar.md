@@ -12,6 +12,8 @@ let capitalize = str => str.replace(/^./gi,str[0].toUpperCase());
 
 ```javascript
    let camalize=(str)=>{
-       let words=str.split("-").map(word=>word.replace(/^./gi,word[0].toUpperCase()));				let sentence=words.join("");}
+       let words=str.split("-").map(word=>word.replace(/^./gi,word[0].toUpperCase()));
+let sentence=words.join("");
+}
 
 ```
