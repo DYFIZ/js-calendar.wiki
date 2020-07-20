@@ -24,8 +24,10 @@ let camalize=(str)=>{
 
 Функция должна возвращать новый массив и не изменять исходный.
 ```javascript
-let filterRange=(arr,a,b)=>{			      let filtered = [];				arr.forEach(item=>{
-if(item>=a && item<=b){			          filtered.push(item);			  }				});			
-return filtered;
+let filterRange=(arr,a,b)=>{			      let filtered = [];				   arr.forEach(item=>{
+  if(item>=a && item<=b{
+    filtered.push(item);
+  }				});			
+  return filtered;
 }
 ```
