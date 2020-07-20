@@ -25,11 +25,11 @@ let camalize=(str)=>{
 Функция должна возвращать новый массив и не изменять исходный.
 ```javascript
 let filterRange=(arr,a,b)=>{			      let filtered = [];
-  arr.forEach(item=>{
+   arr.forEach(item=>{
     if(item>=a && item<=b){
       filtered.push(item);
-    }
-  });			
+   }
+    });			
   return filtered;
 }
 ```
@@ -42,8 +42,8 @@ let filterRange=(arr,a,b)=>{			      let filtered = [];
 
 ```javascript
 let filterRangeInPlace(arr,a,b)=>{
-arr.forEach(item=>{
-   if(item>=a && item<=b){
+  arr.forEach(item=>{
+   if(item>=a && item<=b)  {
 arr.splice(arr.indexOf(item,0),1);}
 });
 }
