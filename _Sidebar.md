@@ -48,3 +48,10 @@ let filterRangeInPlace(arr,a,b)=>{
   });
 }
 ```
+***
+Сортировать в порядке по убиванию:
+
+```javascript
+arr.sort((a,b)=>{
+   return a-b;			}).reverse();
+```
