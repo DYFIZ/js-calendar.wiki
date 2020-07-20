@@ -33,3 +33,14 @@ let filterRange=(arr,a,b)=>{			      let filtered = [];
   return filtered;
 }
 ```
+
+
+***
+Напишите функцию filterRangeInPlace(arr, a, b), которая принимает массив arr и удаляет из него все значения кроме тех, которые находятся между a и b. То есть, проверка имеет вид a ≤ arr[i] ≤ b.
+
+Функция должна изменять принимаемый массив и ничего не возвращать.
+
+```javascript
+let filterRangeInPlace(arr,a,b)=>{							  arr.forEach(item=>{			    if(item>=a && item<=b){		    arr.splice(arr.indexOf(item,0),1);				  }				});	
+}
+```
