@@ -65,3 +65,43 @@ arr.sort((a,b)=>{
 ```javascript
 let copySorted = arr=>arr.slice().sort();
 ```
+
+***
+Создайте функцию конструктор Calculator, которая создаёт «расширяемые» объекты калькулятора.
+
+Задание состоит из двух частей.
+
+Во-первых, реализуйте метод calculate(str), который принимает строку типа "1 + 2" в формате «ЧИСЛО оператор ЧИСЛО» (разделено пробелами) и возвращает результат. Метод должен понимать плюс + и минус -.
+
+Пример использования:
+
+let calc = new Calculator;
+
+alert( calc.calculate("3 + 7") ); // 10
+Затем добавьте метод addMethod(name, func), который добавляет в калькулятор новые операции. Он принимает оператор name и функцию с двумя аргументами func(a,b), которая описывает его.
+
+Например, давайте добавим умножение *, деление / и возведение в степень **:
+```javascript
+let powerCalc = new Calculator;
+powerCalc.addMethod("*", (a, b) => a * b);
+powerCalc.addMethod("/", (a, b) => a / b);
+powerCalc.addMethod("**", (a, b) => a ** b);
+
+let result = powerCalc.calculate("2 ** 3");
+alert( result ); // 8
+```
+
+
+```javascript
+
+function Calculator(){
+let methods=[];			this.calculate=(str)=>{				 let params=str.split(" ");				 let operator=params.find(
+el=>isNaN(el*3));
+				 params.splice(params.indexOf(operator),1);				 methods.forEach(item=>{				 if(item.name===operator){					 item.fn.apply(null,params);					 }				 });
+}; 
+			 
+this.addMethod=(name,fn)=>{
+				methods.push({"name":name,"fn":fn});
+			};
+		 }
+```
