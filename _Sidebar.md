@@ -95,19 +95,18 @@ alert( result ); // 8
 ```javascript
 
 function Calculator(){
-let methods=[];
-this.calculate=(str)=>{
-let params=str.split(" ");
-let operator=params.find(
-el=>isNaN(el*3));
+  let methods=[];
+  this.calculate=(str)=>{
+    let params=str.split(" ");
+    let operator=params.find(el=>isNaN(el*3));
 params.splice(params.indexOf(operator),1);
-methods.forEach(item=>{
-if(item.name===operator){
-item.fn.apply(null,params);					 }				 });
+    methods.forEach(item=>{
+    if(item.name===operator){
+    item.fn.apply(null,params);
+}				 });
 }; 
 			 
 this.addMethod=(name,fn)=>{
-				methods.push({"name":name,"fn":fn});
-			};
-		 }
+methods.push({"name":name,"fn":fn});};
+}
 ```
