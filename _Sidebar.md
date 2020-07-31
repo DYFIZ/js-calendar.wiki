@@ -146,11 +146,10 @@ let arr = [ vasya, petya, masha ];
 ```javascript
 
 function sortByAge(persons){
-				let res=new Array();
-				
-				if(!Array.isArray(persons)){
-				throw new Error("argument isn't array");
-				}
+let res=new Array();
+if(!Array.isArray(persons)){
+throw new Error("argument isn't array");
+}
 				
 				let age=persons.map(item=>item.age).sort();	
 				age.forEach(function(ageItem,index){
@@ -158,4 +157,17 @@ function sortByAge(persons){
 				return res;	
 			}
 ```
+***
+У вас есть массив объектов user, и у каждого из объектов есть name, surname и id.
 
+Напишите код, который создаст ещё один массив объектов с параметрами id и fullName, где fullName – состоит из name и surname.
+
+```javascript
+let userMapped=arr.map(item=>{
+item.fullName=item.name+item.surname
+delete item.name;
+delete item.surname;
+ return item;
+});
+			
+```
