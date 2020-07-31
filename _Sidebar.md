@@ -130,8 +130,32 @@ alert( names ); // Вася, Петя, Маша
 ```javascript
 let arr=[{name:"Vasya",age:25},{name:"Petya",age:23},{name:"Masha",age:21}];
 let names=arr.map(item=>item.name);		
-		
-		
-
-
 ```
+
+
+***
+Напишите функцию sortByAge(users), которая принимает массив объектов со свойством age и сортирует их по нему.
+
+```javascript
+let vasya = { name: "Вася", age: 25 };
+let petya = { name: "Петя", age: 30 };
+let masha = { name: "Маша", age: 28 };
+
+let arr = [ vasya, petya, masha ];
+```
+```javascript
+
+function sortByAge(persons){
+				let res=new Array();
+				
+				if(!Array.isArray(persons)){
+				throw new Error("argument isn't array");
+				}
+				
+				let age=persons.map(item=>item.age).sort();	
+				age.forEach(function(ageItem,index){
+					res[index]=persons.find(item=>item.age===ageItem);				});				
+				return res;	
+			}
+```
+
