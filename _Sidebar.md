@@ -150,12 +150,11 @@ let res=new Array();
 if(!Array.isArray(persons)){
 throw new Error("argument isn't array");
 }
-				
-				let age=persons.map(item=>item.age).sort();	
-				age.forEach(function(ageItem,index){
-					res[index]=persons.find(item=>item.age===ageItem);				});				
-				return res;	
-			}
+let age=persons.map(item=>item.age).sort();
+age.forEach(function(ageItem,index){
+res[index]=persons.find(item=>item.age===ageItem);				});
+return res;
+}
 ```
 ***
 У вас есть массив объектов user, и у каждого из объектов есть name, surname и id.
