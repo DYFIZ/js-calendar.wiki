@@ -191,6 +191,7 @@ return this;
 
 ```javascript
 let getAverageAge=function(users){
-let userMapped=users.reduce((acc,item,index,users)=>acc+item.age,0);			    return Math.floor(userMapped/=users.length);	
+let userMapped=users.reduce((acc,item,index,users)=>acc+item.age,0);
+return Math.floor(userMapped/=users.length);	
 }
 ```
