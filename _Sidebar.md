@@ -194,4 +194,40 @@ let getAverageAge=function(users){
 let userMapped=users.reduce((acc,item,index,users)=>acc+item.age,0);
 return Math.floor(userMapped/=users.length);	
 }
+
+```
+
+***
+Напишіть функцію яка фідфільтровує масив та робить його елементи унікальними
+
+```javascript
+Object.defineProperty(Array.prototype,'unique',{
+			value: function(){
+		    let self=this;
+			self.forEach(function(item){
+			//out("foreach:"+str);
+			let filteredIndex=[];
+			
+			
+			self.forEach(function(el,index){	 
+			   if(item===el){
+			    filteredIndex.push(index);
+			   }
+			});
+			
+			
+			
+			if(filteredIndex.length>1){
+			   for(let i=1;i<filteredIndex.length;i++){
+			      self.splice(filteredIndex[i],1);
+			   }
+			}
+			
+			});
+			
+			
+			
+			return self;
+			}
+		});
 ```
